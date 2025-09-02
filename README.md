@@ -11,8 +11,8 @@ This project uses machine learning to predict rainfall based on historical data.
 1. Place your `rainfallDataset.csv` in the project directory.
 2. Create and activate the Python virtual environment (Windows):
    ```powershell
-   python -m venv gyana
-   .\gyana\Scripts\Activate.ps1
+   python -m venv venv-rp
+   .\venv-rp\Scripts\Activate.ps1
    ```
 3. Install dependencies:
    ```
